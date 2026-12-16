@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Brico Dépôt Product API](#brico-dépôt-product-api) | `/v2/bricodepot/product` | 1 | Read one Brico Dépôt product from its product URL. You get price, brand, SKU, and availability. |
-| [Brico Dépôt Search API](#brico-dépôt-search-api) | `/v2/bricodepot/search` | 1 | Search Brico Dépôt with a /produits/ listing URL, not a keyword box. Page 2 is the same path with /2 at the end. |
+| [Brico Dépôt Product API](#brico-dépôt-product-api) | `/v2/bricodepot/product` | 100 | Read one Brico Dépôt product from its product URL. You get price, brand, SKU, and availability. |
+| [Brico Dépôt Search API](#brico-dépôt-search-api) | `/v2/bricodepot/search` | 100 | Search Brico Dépôt with a /produits/ listing URL, not a keyword box. Page 2 is the same path with /2 at the end. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one Brico Dépôt product from its product URL. You get price, brand, SKU, and availability.
 
-`GET | POST https://api.piloterr.com/v2/bricodepot/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bricodepot/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -187,7 +187,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Brico Dépôt with a /produits/ listing URL, not a keyword box. Page 2 is the same path with /2 at the end.
 
-`GET | POST https://api.piloterr.com/v2/bricodepot/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/bricodepot/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -359,7 +359,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/bricodepot/product` **1**, `/v2/bricodepot/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/bricodepot/product` **100**, `/v2/bricodepot/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Brico Dépôt API return?
 
